@@ -1,0 +1,3 @@
+# Accessibility
+Semantic header, navigation, one H1, main, footer and visible skip link support keyboard navigation. Native select/range/checkbox/buttons retain platform semantics. Draft status uses a status region; applied crossing counts, finite run lengths, sequences and complete W/F matrix are text equivalents to the SVG, whose name describes its purpose. Each table has a caption. Color and strand layering are not the sole indicators.
+Controls and graphic proof stack at narrow sizes, and reduced-motion disables smooth scrolling. Actual browser fixtures check native keyboard and touch-capable contexts at four widths and both motion preferences. No comprehensive accessibility conformance claim.
