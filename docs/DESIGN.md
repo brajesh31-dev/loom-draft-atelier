@@ -1,0 +1,4 @@
+# Editorial visual identity
+Ink blue, pale linen and rust form an original textile-inspired graphic system. The archive contains four independently calculated binary crossing plates, with cover and mark separately composed as SVG. Large serif headlines, small measurement labels and asymmetrical imagery establish a print studio mood rather than a generic dashboard.
+The bench exposes native controls, draft status and numeric receipts before two complementary proofs: actual crossed SVG strand order and W/F plus tie tables. Visible differences arise directly from the model, not swapped image assets. Narrow layouts stack naturally, and small receipt groups wrap without document overflow.
+The official Materia listing informed broad craft editorial hierarchy only. No copied imagery, layout, fonts, source or physical manufacturing instructions.
