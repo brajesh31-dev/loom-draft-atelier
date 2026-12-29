@@ -42,7 +42,11 @@ npm install --no-save --no-package-lock --ignore-scripts --no-audit --no-fund pl
 CHROMIUM_PATH=/path/to/chrome npm run test:browser
 ```
 
-Hosted browser tests read all64 actual SVG top-strand line orders and coordinates, stroke and line lengths; verify binary and tie receipts, native keyboard/touch, draft/apply/undo/reset, presets, canonical routes and original art, 404, no overflow or browser errors at four sizes and both motion preferences. Pages deploys after tests; CodeQL scans JavaScript and Actions. Actual final runs must be observed.
+Hosted browser tests read all64 actual SVG top-strand line orders and coordinates, stroke and line lengths; verify binary and tie receipts, native keyboard/touch, draft/apply/undo/reset, presets, canonical routes and original art, 404, no overflow or browser errors at four sizes and both motion preferences. Pages deploys after tests; CodeQL scans JavaScript and Actions. The initial hosted verification is recorded below.
 
 ## Provenance
 Official Framer marketplace [Materia](https://www.framer.com/marketplace/templates/materia/) influenced broad craft editorial portfolio hierarchy only. Original code, image plates and fictional studio copy are independently authored. No copied textile patterns, material images, fonts, source, exact layout or external runtime assets. No actual maker, physical loom guidance, manufacturing, sales, transactions, audio, license grant, release or registry distribution.
+
+## Verified deployment — 29 December 2026
+
+Exact original source commit `8f8985f9b5f9028c0798df346093c4f4c472928e` passed [Pages verification and deployment](https://github.com/brajesh31-dev/loom-draft-atelier/actions/runs/52526187221) and [CodeQL](https://github.com/brajesh31-dev/loom-draft-atelier/actions/runs/52526187310). A separate oracle tested all 1,024 settings: 65,536 actual crossing bits and 87,040 independent comparisons including tie-table bits, contiguous run lengths and counts. Direct live verification confirmed all 64 SVG pairs paint the declared upper strand last, with 42-unit line geometry; phase 1 with tie 1:1 inverted yields 24 vertical and 40 horizontal top crossings with longest runs 1/3, only after Apply. Undo, Chevron phase 7, Reset and archive Block selection all behaved as documented. All four archive illustrations loaded. See [recorded test evidence](docs/TESTING.md).
