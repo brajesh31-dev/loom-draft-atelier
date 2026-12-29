@@ -1,0 +1,2 @@
+# Security
+Only allowlisted synthetic pattern keys and bounded selectors enter the model. SVG elements use explicit namespace DOM APIs; output text uses textContent. There are no inputs for personal information, storage, accounts, uploads, external runtime requests or credentials. Report reproducible concerns through security reporting if available or a minimal issue with commit, browser and synthetic settings; do not share private information. Pinned test tooling and scoped deployment permissions are used; CodeQL is not an exhaustive guarantee.
