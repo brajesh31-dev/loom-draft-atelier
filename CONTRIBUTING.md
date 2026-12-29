@@ -1,0 +1,2 @@
+# Contributing
+Keep the project a fictional binary graphic. Do not import real or proprietary patterns, photographs, fonts, physical machine setup or production instructions. Preserve exact lookup semantics and independent bitmask tests. Changes to strand painting order must update actual browser geometry and text-grid assertions. Run model and hosted-style browser checks before proposing changes. No release/license authority is implied.
