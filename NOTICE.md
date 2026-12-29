@@ -1,0 +1,2 @@
+# Original work and limits
+Loom Draft Atelier is fictional. Original vector plates, independent source and editorial text were created for this project. The official Framer Materia listing informed broad craft studio hierarchy only; no proprietary source, layout, text, fonts or imagery was copied. No real manufacturing, machinery, clients, commercial service, transactions, audio, license grant, release or package distribution.
